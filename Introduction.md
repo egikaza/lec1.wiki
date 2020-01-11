@@ -1,4 +1,5 @@
-very nice project and tool for smart homes and any smart environments, look at PIMATIC
+
+Very nice project and tool for smart homes and any smart environments, look at PIMATIC
 # Pimatic
 Full description and files on github [pimatic](https://github.com/pimatic/pimatic)
 
