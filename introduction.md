@@ -1,7 +1,9 @@
 very nice project and tool for smart homes and any smart environments, look at PIMATIC
 # Pimatic
 Full description and files on github [pimatic](https://github.com/pimatic/pimatic)
+
 # Homeduino project and API
 With Pimatic I recommend to use homeduino project look at gitgub https://github.com/pimatic/homeduino
+
 How to implement hmeduino to pimatic look at https://pimatic.org/plugins/pimatic-homeduino/
  
