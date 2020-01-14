@@ -2,7 +2,8 @@
 # About me
 ...
 
-# Virtual machine (c) Oracle VirtualBox https://www.virtualbox.org/
+# Virtual machine (c) Oracle VirtualBox 
+You can download from https://www.virtualbox.org/
 
 Very nice project and tool for smart homes and any smart environments, look at PIMATIC
 # Pimatic
