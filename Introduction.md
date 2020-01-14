@@ -2,6 +2,8 @@
 # About me
 ...
 
+# Virtual machine (c) Oracle VirtualBox https://www.virtualbox.org/
+
 Very nice project and tool for smart homes and any smart environments, look at PIMATIC
 # Pimatic
 Full description and files on github [pimatic](https://github.com/pimatic/pimatic)
@@ -12,4 +14,5 @@ With Pimatic I recommend to use homeduino project look at gitgub https://github.
 How to implement hmeduino to pimatic look at https://pimatic.org/plugins/pimatic-homeduino/
 # Easy Eda
 For electronic design, schematic edit and simulation, PCB design and fabrication very excellent and simple tool [easyeda](https://easyeda.com/)
+
  
